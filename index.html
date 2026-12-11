@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#111017" name="theme-color"/>
-<meta content="Nervovi to inicjatywa Magdy i Bartka. Rozwijamy pomysły na dostępne narzędzia AI wspierające osoby po udarze, z dystonią i innymi chorobami neurologicznymi." name="description"/>
+<meta content="Nervovi: dostępne narzędzia dla osób z chorobami neurologicznymi i ich bliskich. Bezpłatny przewodnik po uzyskaniu orzeczenia po udarze w Warszawie." name="description"/>
 
 
 
@@ -45,6 +45,30 @@ html[data-zoom="large"] .head-inner{align-items:flex-start;flex-direction:column
 @media(forced-colors:active){:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid Highlight}.control[aria-pressed=true]{border:3px solid Highlight}.btn,.control,summary,select{border:2px solid ButtonText}.hero,.panel,.notice,.quote{background:Canvas;color:CanvasText}.accent,.eyebrow{color:CanvasText}.btn,.btn-outline{color:LinkText;background:Canvas}.brand img{forced-color-adjust:none;background:#111017}}
 [hidden]{display:none!important}
 
+
+/* NERVOVI Navigator: moduł korzysta z istniejących zmiennych i trybów dostępności. */
+.site-nav .nav-guide{color:var(--pink-bright);text-decoration:underline;text-underline-offset:.25em}
+.hero-guide-note{font-size:.88rem;color:var(--muted);max-width:36rem;margin:.9rem 0 0}
+.navigator-section{border-block:1px solid var(--stroke)}
+.navigator-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:start;border-top:3px solid var(--pink-bright)}
+.navigator-card>*{min-width:0}
+.navigator-tag{font-size:.82rem;font-weight:800;color:var(--pink-bright);margin:0 0 .65rem}
+.navigator-copy h3{font-size:clamp(1.35rem,2.4vw,2rem);margin-bottom:.75rem}
+.navigator-copy p:not(.navigator-tag),.navigator-steps p,.navigator-disclaimer{color:var(--muted)}
+.navigator-copy .actions{margin-top:20px}
+.navigator-meta,.navigator-disclaimer{font-size:.88rem}
+.navigator-meta{margin:.75rem 0 0}
+.navigator-preview{border-inline-start:1px solid var(--stroke);padding-inline-start:clamp(16px,3vw,32px)}
+.navigator-preview h3{font-size:1.15rem}
+.navigator-steps{padding-inline-start:1.5em;margin:.9rem 0 0}
+.navigator-steps li{padding-inline-start:.35em;margin:.85rem 0}
+.navigator-steps li::marker{font-weight:800;color:var(--pink-bright)}
+.navigator-steps p{font-size:.92rem;margin:.2rem 0 0}
+.navigator-disclaimer{margin:1rem 0 0;max-width:82ch}
+@media(max-width:900px){.navigator-card{grid-template-columns:minmax(0,1fr)}.navigator-preview{border-inline-start:0;border-top:1px solid var(--stroke);padding:20px 0 0}}
+html[data-focus="true"] .navigator-card,html[data-zoom="large"] .navigator-card{grid-template-columns:minmax(0,1fr)}
+html[data-focus="true"] .navigator-preview,html[data-zoom="large"] .navigator-preview{border-inline-start:0;border-top:1px solid var(--stroke);padding:20px 0 0}
+
 </style>
 <meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Nervovi" name="author"/><link href="https://nervovi.org/" rel="canonical"/><link href="/favicon.ico" rel="icon" sizes="any"/><link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/><link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><meta content="website" property="og:type"/><meta content="pl_PL" property="og:locale"/><meta content="Nervovi" property="og:site_name"/><meta content="https://nervovi.org/" property="og:url"/><meta content="Nervovi | Technologia bliżej człowieka" property="og:title"/><meta content="Magda żyje z dystonią, Bartek jest po udarze. Razem rozwijają Nervovi, inicjatywę dostępnych rozwiązań AI dla osób z chorobami neurologicznymi." property="og:description"/><meta content="https://nervovi.org/assets/nervovi-social.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Magda i Bartek, współtwórcy inicjatywy Nervovi, przed neonowym logo" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="Nervovi | Technologia bliżej człowieka" name="twitter:title"/><meta content="AI bliżej potrzeb osób z chorobami neurologicznymi. Poznaj Magdę, Bartka i ich inicjatywę." name="twitter:description"/><meta content="https://nervovi.org/assets/nervovi-social.jpg" name="twitter:image"/><script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -82,7 +106,7 @@ html[data-zoom="large"] .head-inner{align-items:flex-start;flex-direction:column
       "@id": "https://nervovi.org/#webpage",
       "url": "https://nervovi.org/",
       "name": "Nervovi | AI i wsparcie osób z chorobami neurologicznymi",
-      "description": "Nervovi to inicjatywa Magdy i Bartka. Rozwijamy pomysły na dostępne narzędzia AI wspierające osoby po udarze, z dystonią i innymi chorobami neurologicznymi.",
+      "description": "Nervovi: dostępne narzędzia dla osób z chorobami neurologicznymi i ich bliskich. Bezpłatny przewodnik po uzyskaniu orzeczenia po udarze w Warszawie.",
       "inLanguage": "pl-PL",
       "isPartOf": {
         "@id": "https://nervovi.org/#website"
@@ -105,7 +129,7 @@ html[data-zoom="large"] .head-inner{align-items:flex-start;flex-direction:column
 <a aria-label="Nervovi, przejdź na początek" class="brand" href="#start"><img alt="Nervovi" decoding="async" height="174" src="assets/logo-nervovi.svg" width="830"/></a>
 <button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" id="menu-toggle" type="button">☰ Menu</button>
 <nav aria-label="Menu główne" class="site-nav" id="site-nav">
-<a href="#o-nas">O nas</a><a href="#misja">Misja</a><a href="#rozwiazania">AI w praktyce</a><a href="#dla-kogo">Dla kogo</a><a href="#kontakt">Kontakt</a><a href="#dostepnosc">Dostępność</a>
+<a href="#o-nas">O nas</a><a href="#misja">Misja</a><a href="#rozwiazania">AI w praktyce</a><a href="/orzeczenie/" class="nav-guide">Orzeczenie po udarze</a><a href="#dla-kogo">Dla kogo</a><a href="#kontakt">Kontakt</a><a href="#dostepnosc">Dostępność</a>
 </nav>
 </div>
 </header>
@@ -135,7 +159,7 @@ html[data-zoom="large"] .head-inner{align-items:flex-start;flex-direction:column
 <button class="control" id="plain-toggle" type="button" aria-pressed="false">Rozwiń prosty język</button>
 </div></fieldset>
 <fieldset class="a11y-group" id="speech-group"><legend>Czytanie na głos</legend><p class="a11y-help" id="speech-help">Czytanie działa tylko z polskim głosem lokalnym dostępnym w systemie. Nie zastępuje czytnika ekranu. Nie uruchamia się automatycznie.</p>
-<div class="a11y-field"><label for="speech-section">Co przeczytać?</label><select id="speech-section"><option value="main">Całą stronę</option><option value="start">Wprowadzenie</option><option value="o-nas">O nas</option><option value="misja">Misja</option><option value="rozwiazania">AI w praktyce</option><option value="dla-kogo">Dla kogo</option><option value="pytania">Pytania</option><option value="kontakt">Kontakt</option><option value="dostepnosc">Dostępność</option></select></div>
+<div class="a11y-field"><label for="speech-section">Co przeczytać?</label><select id="speech-section"><option value="main">Całą stronę</option><option value="start">Wprowadzenie</option><option value="o-nas">O nas</option><option value="misja">Misja</option><option value="navigator">Orzeczenie po udarze</option><option value="rozwiazania">AI w praktyce</option><option value="dla-kogo">Dla kogo</option><option value="pytania">Pytania</option><option value="kontakt">Kontakt</option><option value="dostepnosc">Dostępność</option></select></div>
 <div class="a11y-buttons"><button type="button" class="control" id="speech-start" aria-describedby="speech-help">Czytaj</button><button type="button" class="control" id="speech-pause" disabled>Wstrzymaj</button><button type="button" class="control" id="speech-stop" disabled>Zatrzymaj</button></div></fieldset>
 <div class="a11y-actions"><button class="control" id="reset-settings" type="button">Przywróć ustawienia</button><button class="control" id="close-settings" type="button">Zamknij ustawienia</button></div>
 <p class="a11y-status" id="access-status" role="status" aria-atomic="true"></p>
@@ -148,8 +172,9 @@ html[data-zoom="large"] .head-inner{align-items:flex-start;flex-direction:column
 <span class="eyebrow">Nervovi · Inicjatywa społeczna</span>
 <h1 id="hero-title">Technologia bliżej <span class="accent">człowieka.</span></h1>
 <p class="lead">Wierzymy, że sztuczna inteligencja może pomagać w codziennym życiu osób z chorobami neurologicznymi. Tworzymy tę inicjatywę z własnego doświadczenia, empatii i przekonania, że dostępność to nie przywilej.</p>
-<div class="actions"><a class="btn" href="#o-nas">Poznaj naszą historię</a><a class="btn btn-outline" href="#misja">Poznaj naszą misję</a></div>
-<details class="plain-summary"><summary>Nervovi w prostym języku</summary><div><ul><li>Nervovi to inicjatywa społeczna.</li><li>Chcemy pomagać osobom z chorobami neurologicznymi.</li><li>Chcemy używać do tego prostych narzędzi komputerowych i sztucznej inteligencji (AI).</li></ul></div></details></div>
+<div class="actions"><a class="btn" href="/orzeczenie/">Uzyskaj orzeczenie po udarze</a><a class="btn btn-outline" href="#o-nas">Poznaj naszą historię</a><a class="btn btn-outline" href="#misja">Poznaj naszą misję</a></div>
+<p class="hero-guide-note">Bezpłatny przewodnik dla osób po udarze i ich bliskich w Warszawie.</p>
+<details class="plain-summary"><summary>Nervovi w prostym języku</summary><div><ul><li>Nervovi to inicjatywa społeczna.</li><li>Chcemy pomagać osobom z chorobami neurologicznymi.</li><li>Chcemy używać do tego prostych narzędzi komputerowych i sztucznej inteligencji (AI).</li><li>Przygotowaliśmy przewodnik, który pomaga uzyskać orzeczenie po udarze w Warszawie. <a href="/orzeczenie/">Otwórz przewodnik.</a></li></ul></div></details></div>
 <figure class="hero-figure"><img alt="Magdalena i Bartosz, współtwórcy Nervovi, stoją obok siebie z uśmiechem przed neonowym logo fundacji" decoding="async" fetchpriority="high" height="588" src="assets/magda-bartek-nervovi.png" width="1045"/><figcaption>Magda i Bartek. Razem tworzymy Nervovi.</figcaption></figure>
 </div>
 </section>
@@ -169,15 +194,42 @@ html[data-zoom="large"] .head-inner{align-items:flex-start;flex-direction:column
 <section aria-labelledby="mission-title" class="section" id="misja" tabindex="-1">
 <div class="container"><span class="eyebrow">Dlaczego to robimy</span><h2 id="mission-title">Nasza misja</h2><p class="section-intro">Chcemy badać, projektować i rozwijać proste, dostępne rozwiązania oparte na sztucznej inteligencji, które wspierają osoby żyjące z chorobami neurologicznymi i ich bliskich w realnych, codziennych sytuacjach.</p><p>Technologia ma pomagać w komunikowaniu potrzeb, organizowaniu dnia i docieraniu do zrozumiałych informacji. Chcemy rozwijać ją wspólnie z osobami, które mają z niej korzystać, z poszanowaniem ich niezależności, prywatności i godności.</p><p class="status">Status: inicjatywa przygotowująca powołanie fundacji · prace nad statutem</p><details class="plain-summary"><summary>Nasza misja w prostym języku</summary><div><ul><li>Chcemy tworzyć i sprawdzać narzędzia AI.</li><li>Mogą one pomagać w planowaniu dnia i porozumiewaniu się z innymi.</li><li>Jesteśmy na etapie przygotowania fundacji.</li></ul></div></details></div>
 </section>
+<!-- NERVOVI NAVIGATOR: istniejąca podstrona /orzeczenie/ -->
+<section aria-labelledby="navigator-title" class="section section-alt navigator-section" id="navigator" tabindex="-1">
+  <div class="container">
+    <span class="eyebrow">Nervovi Navigator · 01 / Dostępne narzędzia</span>
+    <h2 id="navigator-title">Przez formalności. <span class="accent">Razem.</span></h2>
+    <p class="section-intro">Nie musisz znać urzędowego języka, żeby zacząć ubiegać się o orzeczenie o stopniu niepełnosprawności. Pomożemy Ci przygotować się do kolejnych etapów.</p>
+    <article class="panel navigator-card" aria-labelledby="navigator-tool-title">
+      <div class="navigator-copy">
+        <p class="navigator-tag">Bezpłatny przewodnik · Warszawa</p>
+        <h3 id="navigator-tool-title">Orzeczenie po udarze. Krok po kroku.</h3>
+        <p>Dla osób po udarze mózgu, ich rodzin i opiekunów. Wybieraj gotowe odpowiedzi zamiast samodzielnie formułować urzędowe pisma. Przygotuj dokumenty i sprawdzaj swoje postępy we własnym tempie.</p>
+        <div class="actions"><a class="btn" href="/orzeczenie/">Uruchom przewodnik <span aria-hidden="true">&nbsp;→</span></a></div>
+        <p class="navigator-meta">Bez konta i bez opłat za korzystanie z przewodnika.</p>
+      </div>
+      <div class="navigator-preview">
+        <h3>W czym Ci pomożemy?</h3>
+        <ol class="navigator-steps">
+          <li><strong>Przygotuj dokumenty</strong><p>Pobierz formularze i sprawdź, co zabrać do lekarza.</p></li>
+          <li><strong>Opisz swoje potrzeby</strong><p>Wybierz gotowe sformułowania i przygotuj wniosek lub pismo.</p></li>
+          <li><strong>Przejdź przez kolejne etapy</strong><p>Przygotuj się do komisji i dowiedz się, co zrobić po otrzymaniu orzeczenia.</p></li>
+        </ol>
+      </div>
+    </article>
+    <p class="navigator-disclaimer">Przewodnik pomaga w przygotowaniu dokumentów. Nie zastępuje urzędu, nie składa wniosku za Ciebie i nie rozstrzyga o stopniu niepełnosprawności.</p>
+    <details class="plain-summary"><summary>Przewodnik w prostym języku</summary><div><ul><li>Chcesz uzyskać orzeczenie po udarze? Pokażemy Ci, co zrobić w Warszawie.</li><li>Możesz wybierać gotowe odpowiedzi i przygotować pisma.</li><li>Nie musisz robić wszystkiego naraz. Możesz korzystać z pomocy bliskiej osoby.</li></ul><p><a href="/orzeczenie/">Otwórz przewodnik krok po kroku.</a></p></div></details>
+  </div>
+</section>
 <section aria-labelledby="ai-title" class="section section-alt" id="rozwiazania" tabindex="-1">
-<div class="container"><span class="eyebrow">AI w praktyce</span><h2 id="ai-title">Małe ułatwienia. Duża różnica.</h2><p class="section-intro">Oto kierunki, które chcemy rozwijać i sprawdzać w rozmowie z przyszłymi użytkownikami. To cele i pomysły, nie deklaracja gotowych produktów.</p>
+<div class="container"><span class="eyebrow">AI w praktyce</span><h2 id="ai-title">Małe ułatwienia. Duża różnica.</h2><p class="section-intro">Oprócz udostępnionego przewodnika chcemy rozwijać kolejne rozwiązania i sprawdzać je w rozmowie z przyszłymi użytkownikami. Poniżej przedstawiamy kierunki dalszych prac, a nie gotowe produkty.</p>
 <div class="grid">
 <article class="panel card"><div class="number">01 / CODZIENNOŚĆ</div><h3>Plan i przypomnienia</h3><p>Przejrzyste listy czynności, przypomnienia i dzielenie trudnych zadań na prostsze etapy.</p></article>
 <article class="panel card"><div class="number">02 / KOMUNIKACJA</div><h3>Łatwiejsze wyrażanie potrzeb</h3><p>Wsparcie przy pisaniu wiadomości, porządkowaniu myśli i przygotowaniu pytań do specjalistów.</p></article>
 <article class="panel card"><div class="number">03 / BLISCY</div><h3>Kontakt i poczucie bezpieczeństwa</h3><p>Proste sposoby komunikowania się z bliskimi i wspierania codziennej samodzielności.</p></article>
 </div>
 <p class="notice">AI może wspierać codzienne funkcjonowanie, ale nie zastępuje lekarza, diagnozy, leczenia ani rehabilitacji. Bezpieczeństwo i prywatność są dla nas ważniejsze niż efektowne obietnice.</p>
-<details class="plain-summary"><summary>Pomysły w prostym języku</summary><div><ul><li>Przypomnienia o codziennych zadaniach.</li><li>Pomoc przy pisaniu wiadomości.</li><li>Łatwiejszy kontakt z bliskimi.</li><li>To nasze pomysły, nie gotowe produkty. AI nie zastępuje lekarza.</li></ul></div></details></div>
+<details class="plain-summary"><summary>Pomysły w prostym języku</summary><div><ul><li>Przypomnienia o codziennych zadaniach.</li><li>Pomoc przy pisaniu wiadomości.</li><li>Łatwiejszy kontakt z bliskimi.</li><li>To pomysły na kolejne narzędzia. Nasz przewodnik po orzeczeniu jest już dostępny. AI nie zastępuje lekarza.</li></ul></div></details></div>
 </section>
 <section aria-labelledby="for-title" class="section" id="dla-kogo" tabindex="-1">
 <div class="container"><span class="eyebrow">Dla kogo</span><h2 id="for-title">Każda historia neurologiczna jest inna.</h2><p class="section-intro">Myślimy o osobach po udarze, żyjących z dystonią, stwardnieniem rozsianym, chorobą Parkinsona, padaczką, migreną oraz innymi schorzeniami neurologicznymi, w tym rzadkimi.</p><p>Ważna jest dla nas także perspektywa rodzin, opiekunów, terapeutów i specjalistów. Nie zakładamy, że jedno rozwiązanie pasuje wszystkim. Najpierw chcemy zrozumieć potrzeby, potem projektować odpowiedzi.</p><details class="plain-summary"><summary>Dla kogo w prostym języku</summary><div><ul><li>Dla osób po udarze i z innymi chorobami neurologicznymi.</li><li>Dla ich bliskich i opiekunów.</li><li>Chcemy poznawać potrzeby osób, którym pomagamy.</li></ul></div></details></div>
